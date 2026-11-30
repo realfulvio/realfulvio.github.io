@@ -2,35 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://realhcok.com/</loc>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://realhcok.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://realhcok.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://realhcok.com/"/>
   </url>
   <url>
     <loc>https://realhcok.com/en/</loc>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://realhcok.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://realhcok.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://realhcok.com/"/>
   </url>
   <url>
     <loc>https://realhcok.com/pronto-rilasci/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://realhcok.com/tracciadoc/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://realhcok.com/tracciadoc/en/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://realhcok.com/mouse-macro-stocazz-superpower/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://realhcok.com/mouse-macro-stocazz-superpower/en/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://realhcok.com/assistenza-portale/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://realhcok.com/smart-working-istituzionale/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
 </urlset>
