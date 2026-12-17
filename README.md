@@ -32,6 +32,7 @@ Le immagini dei progetti sono copie ridimensionate delle icone e dei loghi origi
 | Assistenza Portale | `public/img/icon-192.png` nel repository pubblico assistenza-portale |
 | Smart Working Istituzionale | `applicazione/assets/icone/rendiconto.ico` nel repository pubblico smart-working-istituzionale |
 | TRACE//PUNK | `src/lib/assets/favicon.svg` nel repository pubblico tracepunk |
+| Fjord | `assets/fjord/logo/fjord-app.svg` nel repository pubblico fjord-vpn, renderizzato a 128 px il 17 dicembre 2026 |
 | Decky Pilot | `assets/brand/decky-pilot-icon-dark.png` nel repository pubblico decky-pilot |
 | Il Maneggio | Logo originale del progetto, fornito dal proprietario tramite il suo repository |
 
